@@ -20,6 +20,7 @@ sudo pacman -S --noconfirm tree-sitter-cli lua-language-server bash-language-ser
 | LuaSnip | Snippet expansion/jumping |
 | catppuccin | Colorscheme |
 | harpoon | Fast file bookmarking/switching |
+| lualine.nvim | Statusline, using catppuccin via "auto" theme |
 
 ## Keymaps:
 Leader = '<Space>'
