@@ -8,7 +8,7 @@ Needed packages (for treesitter and LSPs):
 ```
 sudo pacman -S --noconfirm tree-sitter-cli lua-language-server bash-language-server pyright clang markdown-oxide
 ```
-![Example](https://github.com/agustux/nvim-dotfiles/blob/main/assets/2026-09-08-112825_hyprshot.png)
+![Example](https://github.com/agustux/nvim/blob/main/assets/2026-09-08-112825_hyprshot.png)
 
 ## Plugins:
 | Plugin | Purpose |
