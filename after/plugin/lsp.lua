@@ -8,5 +8,6 @@ vim.lsp.enable({
     "pyright",
     "clangd",
     "markdown_oxide",
+    "rust_analyzer",
 })
 

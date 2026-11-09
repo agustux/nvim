@@ -6,7 +6,7 @@ Simplicitymaxxing
 
 Needed packages (for treesitter and LSPs):
 ```
-sudo pacman -S --noconfirm tree-sitter-cli lua-language-server bash-language-server pyright clang markdown-oxide
+sudo pacman -S --noconfirm tree-sitter-cli lua-language-server bash-language-server pyright clang markdown-oxide rust-analyzer
 ```
 ![Example](https://github.com/agustux/nvim/blob/main/assets/2026-09-08-112825_hyprshot.png)
 
