@@ -12,3 +12,6 @@ vim.keymap.set("n", "N", "Nzzzv")
 
 vim.keymap.set("n", "<leader>s", [[:%s/\<<C-r><C-w>\>/<C-r><C-w>/gI<Left><Left><Left>]])
 vim.keymap.set("n", "<leader>x", "<cmd>!chmod +x %<CR>")
+
+vim.keymap.set("n", "<C-S-h>", "<C-w>h")
+vim.keymap.set("n", "<C-S-l>", "<C-w>l")
